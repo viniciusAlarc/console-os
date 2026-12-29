@@ -1,6 +1,6 @@
 # Auditor de referências (G12/G16): falha quando CLAUDE.md, AGENTS.md ou documento aponta para arquivo que não existe.
 # --sem-home: caminhos ~/ são da máquina do usuário e não existem aqui.
-# Só no push: o repositório é privado e gasta a cota de minutos do GitHub Actions.
+# Só no push: um pull request do próprio repositório rodaria duas vezes a mesma conferência.
 name: CI (auditor)
 
 on:

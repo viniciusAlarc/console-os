@@ -28,7 +28,7 @@ não comprado**. Próximo passo: a lista de favoritos (P1-1) e a escolha dos 3 p
 
 ## Regras técnicas deste projeto: invioláveis
 
-1. **Arquivo de jogo nunca entra no Git**, nem com o repositório privado: ROM, ISO, BIOS, executável extraído, asset e
+1. **Repositório público: arquivo de jogo nunca entra no Git**, nem dado pessoal ou segredo (G13): ROM, ISO, BIOS, executável extraído, asset e
    **C++ gerado a partir do jogo**. Entram configuração, patch nosso, script e ficha. O `.gitignore` bloqueia as extensões
    conhecidas, mas ROM de Mega Drive usa `.md`: conferir à mão. As cópias são as do próprio usuário; não procurar nem
    baixar jogo.

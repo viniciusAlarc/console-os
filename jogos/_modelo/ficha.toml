@@ -1,0 +1,30 @@
+# Modelo da ficha de um jogo. Copiar a pasta _modelo para jogos/<nome-do-jogo> e preencher.
+# Aqui entra só informação: a ROM, a ISO e o código gerado ficam fora do repositório.
+
+[jogo]
+titulo = ""
+console = ""          # snes, n64, ps1, ps2, xbox360...
+regiao = ""           # usa, eur, jpn
+sha256 = ""           # da sua cópia, para saber se é a versão que o port aceita
+
+[execucao]
+modo = ""             # "recompilado" ou "emulado"
+projeto = ""          # endereço do port ou da ferramenta
+versao = ""           # tag ou commit exato, para repetir o resultado
+licenca = ""
+patches = []
+
+[saves]
+formato = ""
+passa_do_windows_para_o_linux = "nao testado"
+
+# Situação em cada ambiente: "nao testado", "abre", "jogavel" ou "zerado"
+[situacao]
+windows = "nao testado"
+linux_wsl = "nao testado"
+linux_usb = "nao testado"
+mini_pc = "nao testado"
+
+[notas]
+desempenho = ""       # fps medido, onde e em qual resolução
+problemas = ""

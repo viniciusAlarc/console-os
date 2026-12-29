@@ -1,0 +1,11 @@
+# Máquina de destino do console. É o único lugar que diz para qual processador compilar:
+# trocou o Mini PC, muda aqui e recompila.
+# O hardware ainda não foi comprado; os valores são os da referência do blueprint.
+
+[alvo]
+nome = "Ryzen 5 PRO 4650GE"
+comprado = false
+sistema = "linux-x86_64"
+march = "znver2" # nunca "native": o notebook é mais novo e geraria instruções que o Mini PC não tem
+gpu = "Radeon Vega 7"
+driver_vulkan = "radv"

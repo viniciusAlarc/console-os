@@ -1,0 +1,69 @@
+# Arquivos de jogo: NUNCA versionar (regra 1 do CLAUDE.md).
+# Atenção: ROM de Mega Drive também usa .md, igual ao Markdown, e por isso não dá para bloquear aqui.
+*.iso
+*.bin
+*.cue
+*.chd
+*.img
+*.mdf
+*.cso
+*.pbp
+*.rvz
+*.wbfs
+*.gcm
+*.gdi
+*.cdi
+*.nes
+*.fds
+*.sfc
+*.smc
+*.gb
+*.gbc
+*.gba
+*.nds
+*.z64
+*.n64
+*.v64
+*.gen
+*.smd
+*.xex
+*.xbe
+*.elf
+*.zip
+*.7z
+*.rar
+
+# Código gerado a partir do jogo e resultado de compilação
+gerado/
+build/
+out/
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.profraw
+*.profdata
+
+# Saves
+*.sav
+*.srm
+*.ps2
+*.mcr
+
+# Segredos e credenciais (G13): nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# Logs, editor e SO
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/

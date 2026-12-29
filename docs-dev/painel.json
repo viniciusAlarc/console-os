@@ -1,0 +1,20 @@
+{
+  "plano": {
+    "nome": "Console OS",
+    "doc": "docs-dev/a-codar/01-plano-fases.md",
+    "fases": [
+      { "nome": "Base e escolha dos jogos", "estado": "andamento" },
+      { "nome": "Três primeiros jogos", "estado": "a fazer" },
+      { "nome": "Launcher e imagem do sistema", "estado": "a fazer" },
+      { "nome": "Compra e ajuste do Mini PC", "estado": "a fazer" },
+      { "nome": "Xbox 360 e ampliação da biblioteca", "estado": "a fazer" }
+    ]
+  },
+  "entregas": [
+    {
+      "data": "2026-12-29",
+      "o_que": "Base do projeto criada",
+      "como": "Blueprint revisado, tabela de consoles, plano de fases, ficha de jogo, auditor e pre-commit"
+    }
+  ]
+}
